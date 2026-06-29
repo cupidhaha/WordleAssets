@@ -124,7 +124,7 @@
             <key>data</key>
             <struct type="DataFile">
                 <key>name</key>
-                <filename>40 101 生于忧患，死于安乐 孟子/partAtlas.css</filename>
+                <filename>50 128 春江花月夜节选/partAtlas.css</filename>
             </struct>
         </map>
         <key>multiPackMode</key>
@@ -173,126 +173,116 @@
         </struct>
         <key>individualSpriteSettings</key>
         <map type="IndividualSpriteSettingsMap">
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/1.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/10.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/100.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/101.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/102.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/103.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/104.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/105.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/106.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/107.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/108.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/109.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/11.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/110.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/111.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/112.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/113.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/114.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/115.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/116.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/117.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/118.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/119.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/12.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/120.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/13.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/14.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/15.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/16.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/17.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/18.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/19.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/2.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/20.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/21.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/22.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/23.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/24.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/25.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/26.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/27.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/28.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/29.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/3.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/30.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/31.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/32.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/33.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/34.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/35.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/36.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/37.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/38.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/39.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/4.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/40.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/41.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/42.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/43.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/44.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/45.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/46.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/47.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/48.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/49.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/5.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/50.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/51.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/52.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/53.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/54.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/55.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/56.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/57.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/58.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/59.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/6.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/60.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/61.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/62.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/63.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/64.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/65.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/66.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/67.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/68.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/69.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/7.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/70.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/71.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/72.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/73.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/74.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/75.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/76.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/77.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/78.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/79.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/8.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/80.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/81.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/82.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/83.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/84.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/85.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/86.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/87.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/88.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/89.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/9.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/90.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/91.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/92.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/93.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/94.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/95.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/96.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/97.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/98.png</key>
-            <key type="filename">40 101 生于忧患，死于安乐 孟子/parts/99.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/1.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/10.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/100.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/101.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/102.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/103.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/104.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/105.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/106.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/107.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/108.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/109.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/11.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/110.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/12.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/13.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/14.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/15.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/16.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/17.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/18.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/19.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/2.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/20.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/21.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/22.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/23.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/24.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/25.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/26.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/27.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/28.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/29.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/3.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/30.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/31.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/32.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/33.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/34.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/35.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/36.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/37.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/38.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/39.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/4.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/40.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/41.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/42.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/43.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/44.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/45.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/46.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/47.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/48.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/49.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/5.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/50.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/51.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/52.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/53.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/54.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/55.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/56.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/57.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/58.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/59.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/6.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/60.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/61.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/62.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/63.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/64.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/65.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/66.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/67.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/68.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/69.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/7.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/70.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/71.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/72.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/73.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/74.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/75.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/76.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/77.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/78.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/79.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/8.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/80.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/81.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/82.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/83.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/84.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/85.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/86.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/87.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/88.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/89.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/9.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/90.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/91.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/92.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/93.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/94.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/95.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/96.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/97.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/98.png</key>
+            <key type="filename">50 128 春江花月夜节选/parts/99.png</key>
             <struct type="IndividualSpriteSettings">
                 <key>pivotPoint</key>
                 <point_f>0.5,0.5</point_f>
@@ -314,126 +304,116 @@
             <struct type="SpriteSheet">
                 <key>files</key>
                 <array>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/1.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/10.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/100.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/101.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/102.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/103.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/104.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/105.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/106.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/107.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/108.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/109.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/11.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/110.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/111.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/112.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/113.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/114.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/115.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/116.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/117.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/118.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/119.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/12.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/120.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/13.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/14.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/15.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/16.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/17.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/18.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/19.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/2.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/20.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/21.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/22.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/23.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/24.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/25.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/26.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/27.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/28.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/29.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/3.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/30.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/31.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/32.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/33.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/34.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/35.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/36.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/37.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/38.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/39.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/4.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/40.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/41.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/42.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/43.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/44.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/45.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/46.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/47.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/48.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/49.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/5.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/50.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/51.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/52.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/53.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/54.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/55.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/56.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/57.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/58.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/59.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/6.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/60.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/61.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/62.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/63.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/64.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/65.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/66.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/67.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/68.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/69.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/7.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/70.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/71.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/72.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/73.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/74.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/75.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/76.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/77.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/78.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/79.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/8.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/80.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/81.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/82.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/83.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/84.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/85.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/86.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/87.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/88.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/89.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/9.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/90.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/91.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/92.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/93.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/94.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/95.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/96.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/97.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/98.png</filename>
-                    <filename>40 101 生于忧患，死于安乐 孟子/parts/99.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/1.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/10.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/100.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/101.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/102.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/103.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/104.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/105.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/106.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/107.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/108.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/109.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/11.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/110.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/12.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/13.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/14.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/15.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/16.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/17.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/18.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/19.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/2.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/20.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/21.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/22.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/23.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/24.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/25.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/26.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/27.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/28.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/29.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/3.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/30.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/31.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/32.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/33.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/34.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/35.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/36.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/37.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/38.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/39.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/4.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/40.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/41.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/42.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/43.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/44.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/45.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/46.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/47.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/48.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/49.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/5.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/50.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/51.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/52.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/53.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/54.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/55.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/56.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/57.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/58.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/59.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/6.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/60.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/61.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/62.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/63.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/64.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/65.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/66.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/67.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/68.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/69.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/7.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/70.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/71.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/72.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/73.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/74.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/75.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/76.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/77.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/78.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/79.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/8.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/80.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/81.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/82.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/83.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/84.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/85.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/86.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/87.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/88.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/89.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/9.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/90.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/91.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/92.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/93.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/94.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/95.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/96.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/97.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/98.png</filename>
+                    <filename>50 128 春江花月夜节选/parts/99.png</filename>
                 </array>
             </struct>
         </map>
